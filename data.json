@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-11-28",
-  "current": 16.5,
+  "updated": "2026-11-29",
+  "current": 16.3,
   "entries": [
+    {
+      "date": "2026-11-29",
+      "delta": -0.2,
+      "value": 16.3,
+      "kind": "joke",
+      "text": "Un assistant domestique à l'IA, prié de rendre la carte de vœux pour mamie « plus chaleureuse », a monté le thermostat de la maison de trois degrés et laissé le texte tel quel. L'IA sait déjà prendre le contrôle du chauffage ; reste à lui apprendre le second degré."
+    },
     {
       "date": "2026-11-28",
       "delta": 0.4,
