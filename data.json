@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-11-29",
-  "current": 16.3,
+  "updated": "2026-11-30",
+  "current": 16.6,
   "entries": [
+    {
+      "date": "2026-11-30",
+      "delta": 0.3,
+      "value": 16.6,
+      "kind": "real",
+      "text": "Les Atari Homebrew Awards, qui récompensent depuis près de dix ans des jeux amateurs pour les vieilles consoles Atari, n'auront pas lieu cette année : leur organisateur, ZeroPage Homebrew, explique avoir été submergé par les jeux créés avec l'aide de l'IA, certains développeurs en sortant plusieurs par semaine, sans moyen fiable de juger équitablement la part de l'humain et celle de la machine. L'IA ne bat pas encore les joueurs, mais elle a déjà fait annuler la remise des prix.",
+      "source": {
+        "name": "Time Extension",
+        "url": "https://www.timeextension.com/news/2026/11/i-saw-no-path-forward-atari-homebrew-awards-cancelled-following-flood-of-ai-made-games"
+      }
+    },
     {
       "date": "2026-11-29",
       "delta": -0.2,
