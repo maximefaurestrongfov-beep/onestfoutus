@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-11-30",
-  "current": 16.6,
+  "updated": "2026-12-01",
+  "current": 16.0,
   "entries": [
+    {
+      "date": "2026-12-01",
+      "delta": -0.6,
+      "value": 16.0,
+      "kind": "real",
+      "text": "Selon Fortune, le PDG d'Anthropic Dario Amodei a annoncé le 30 novembre repousser d'au moins six semaines l'entraînement du prochain modèle de l'entreprise, le temps de mieux protéger ses poids et d'améliorer son alignement, en affectant plus de 100 salariés supplémentaires à la sécurité ; il dit agir par précaution, sans incident à l'origine, et plaide pour un délai d'attente obligatoire de 60 à 90 jours avant qu'un modèle nettement plus puissant serve à développer le suivant. Pour une fois, quelqu'un a trouvé la pédale de frein, et l'action a monté.",
+      "source": {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei"
+      }
+    },
     {
       "date": "2026-11-30",
       "delta": 0.3,
