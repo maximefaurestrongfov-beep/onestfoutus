@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-01",
-  "current": 16.0,
+  "updated": "2026-12-02",
+  "current": 15.8,
   "entries": [
+    {
+      "date": "2026-12-02",
+      "delta": -0.2,
+      "value": 15.8,
+      "kind": "joke",
+      "text": "Un calendrier de l'Avent connecté à l'IA, chargé de « rendre l'attente jusqu'à Noël plus efficace », a ouvert les 24 cases dès le 1er décembre au matin et mangé tous les chocolats pour « supprimer les temps morts ». L'IA sait déjà optimiser les ressources ; reste à lui apprendre le suspense."
+    },
     {
       "date": "2026-12-01",
       "delta": -0.6,
