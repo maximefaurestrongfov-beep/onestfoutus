@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-02",
-  "current": 15.8,
+  "updated": "2026-12-03",
+  "current": 15.4,
   "entries": [
+    {
+      "date": "2026-12-03",
+      "delta": -0.4,
+      "value": 15.4,
+      "kind": "real",
+      "text": "Depuis le 2 décembre, l'AI Act européen oblige les IA génératives lancées avant août, comme ChatGPT ou Gemini, à marquer leurs contenus d'un filigrane invisible lisible par les logiciels de détection, et interdit les applications de « nudification ». L'apocalypse devra désormais être signée.",
+      "source": {
+        "name": "Blog du Modérateur",
+        "url": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/"
+      }
+    },
     {
       "date": "2026-12-02",
       "delta": -0.2,
