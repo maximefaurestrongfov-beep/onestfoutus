@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-03",
-  "current": 15.4,
+  "updated": "2026-12-04",
+  "current": 15.9,
   "entries": [
+    {
+      "date": "2026-12-04",
+      "delta": 0.5,
+      "value": 15.9,
+      "kind": "real",
+      "text": "Selon le cabinet Challenger, Gray & Christmas, cité par CFO Dive le 3 décembre, les entreprises américaines ont annoncé 75 321 suppressions de postes en novembre, 71 % de plus qu'en octobre, dont 20 992 attribuées à l'IA, deuxième motif derrière la conjoncture économique ; depuis janvier, l'IA en totalise 142 393, soit 160 % de plus qu'un an plus tôt, surtout hors du secteur tech. Le cabinet compte toute suppression où l'IA est mentionnée : elle n'a pas encore pris les emplois, mais elle est déjà devenue l'excuse préférée des plans sociaux.",
+      "source": {
+        "name": "CFO Dive",
+        "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+      }
+    },
     {
       "date": "2026-12-03",
       "delta": -0.4,
