@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-04",
-  "current": 15.9,
+  "updated": "2026-12-05",
+  "current": 16.5,
   "entries": [
+    {
+      "date": "2026-12-05",
+      "delta": 0.6,
+      "value": 16.5,
+      "kind": "real",
+      "text": "Selon le New York Times du 3 décembre, cité par Bitcoin.com News le 4 décembre, la NSA a demandé à OpenAI et Anthropic d'arrêter leurs recherches en cryptographie, ou de les confier à une petite équipe travaillant avec l'agence, après des découvertes non publiées que les deux laboratoires ont transmises au gouvernement américain ; le 2 décembre, la NSA, la CISA et la Maison-Blanche avaient pressé les opérateurs sensibles d'accélérer le passage à la cryptographie post-quantique, en assurant qu'il n'y avait « pas de menace immédiate et généralisée ». Les IA ne savent toujours pas plier un drap-housse, mais elles inquiètent déjà les gardiens des cadenas.",
+      "source": {
+        "name": "Bitcoin.com News",
+        "url": "https://news.bitcoin.com/security/nsa-openai-anthropic-pause-cryptography-research-nyt/"
+      }
+    },
     {
       "date": "2026-12-04",
       "delta": 0.5,
