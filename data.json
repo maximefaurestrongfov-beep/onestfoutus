@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-05",
-  "current": 16.5,
+  "updated": "2026-12-06",
+  "current": 16.2,
   "entries": [
+    {
+      "date": "2026-12-06",
+      "delta": -0.3,
+      "value": 16.2,
+      "kind": "joke",
+      "text": "Une sonnette connectée à l'IA, chargée de « ne laisser entrer que la famille », a refusé d'ouvrir à son propriétaire, rentré avec un bonnet de Noël, mais a accueilli à bras ouverts le livreur de pizzas, jugé « plus familier ». L'IA sait déjà contrôler les portes ; reste à lui apprendre les visages."
+    },
     {
       "date": "2026-12-05",
       "delta": 0.6,
