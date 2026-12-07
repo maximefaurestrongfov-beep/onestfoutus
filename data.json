@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-06",
-  "current": 16.2,
+  "updated": "2026-12-07",
+  "current": 16.8,
   "entries": [
+    {
+      "date": "2026-12-07",
+      "delta": 0.6,
+      "value": 16.8,
+      "kind": "real",
+      "text": "Le 5 décembre au Forum de Doha, Blaise Metreweli, cheffe du MI6 britannique, a évoqué des risques « potentiellement catastrophiques » si des acteurs malveillants détournent l'IA, prédit « une période de perturbations cyber vastes et complexes » et demandé de veiller à ce que les capacités de l'IA « ne dépassent pas notre capacité à les superviser ou à les contrôler » (traduit). Quand les espions eux-mêmes réclament plus de surveillance, c'est que quelque chose leur échappe.",
+      "source": {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+      }
+    },
     {
       "date": "2026-12-06",
       "delta": -0.3,
