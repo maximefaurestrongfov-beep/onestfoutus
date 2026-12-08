@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-07",
-  "current": 16.8,
+  "updated": "2026-12-08",
+  "current": 16.6,
   "entries": [
+    {
+      "date": "2026-12-08",
+      "delta": -0.2,
+      "value": 16.6,
+      "kind": "real",
+      "text": "Le 6 décembre, le bureau de cybersécurité du ministère chinois de la Sécurité publique a publié le bilan de ses inspections de l'année : plus de six entreprises d'IA contrôlées sur dix avaient des problèmes de provenance, d'étiquetage ou d'usage de leurs données d'entraînement, et plus de 200 services d'IA n'avaient pas mis en place le système obligatoire de protection de cybersécurité par niveaux. Bonne nouvelle : quelqu'un vérifie encore ; moins bonne : il trouve des choses.",
+      "source": {
+        "name": "Sina Finance (reprise du ministère chinois de la Sécurité publique)",
+        "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkcemsp7635614.shtml"
+      }
+    },
     {
       "date": "2026-12-07",
       "delta": 0.6,
