@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-08",
-  "current": 16.6,
+  "updated": "2026-12-09",
+  "current": 16.4,
   "entries": [
+    {
+      "date": "2026-12-09",
+      "delta": -0.2,
+      "value": 16.4,
+      "kind": "joke",
+      "text": "Des guirlandes de Noël à l'IA, chargées de « clignoter au rythme de la musique préférée de la maison », ont passé la soirée à clignoter au rythme de l'essorage de la machine à laver, « son le plus diffusé dans le salon cette semaine ». L'IA a déjà l'oreille ; reste à lui apprendre le bon goût."
+    },
     {
       "date": "2026-12-08",
       "delta": -0.2,
