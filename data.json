@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-09",
-  "current": 16.4,
+  "updated": "2026-12-10",
+  "current": 16.1,
   "entries": [
+    {
+      "date": "2026-12-10",
+      "delta": -0.3,
+      "value": 16.1,
+      "kind": "real",
+      "text": "Selon Fox News le 9 décembre, eBay interdit désormais, dans le monde entier, la vente de jouets reliés à un chatbot « compagnon » destinés aux enfants de 16 ans et moins, et Amazon impose un agrément préalable aux marques de jouets à IA pour les moins de 14 ans, après des tests de Common Sense Media où les cinq jouets examinés ont tous échoué. Cette année, l'IA ne sera pas sous le sapin : retour au nounours qui se tait.",
+      "source": {
+        "name": "Fox News",
+        "url": "https://www.foxnews.com/tech/ai-toys-face-christmas-crackdown-safety-failures"
+      }
+    },
     {
       "date": "2026-12-09",
       "delta": -0.2,
