@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-10",
-  "current": 16.1,
+  "updated": "2026-12-11",
+  "current": 16.7,
   "entries": [
+    {
+      "date": "2026-12-11",
+      "delta": 0.6,
+      "value": 16.7,
+      "kind": "real",
+      "text": "Selon l'AP, reprise par SFist le 10 décembre, au moins 17 États américains ont signalé des attaques assistées par l'IA contre leurs systèmes d'allocations chômage, avec des demandes au nom de personnes décédées et des changements suspects d'e-mails et de coordonnées bancaires ; mercredi matin, neuf États, dont le Texas et le New Jersey, avaient coupé leur portail en ligne, sans qu'on sache si tous ces arrêts y étaient liés. Les machines ne nous ont pas encore pris nos emplois, mais elles pointent déjà au chômage à notre place.",
+      "source": {
+        "name": "SFist (d'après l'AP)",
+        "url": "https://sfist.com/2026/12/10/unemployment-systems-in-17-states-attacked-using-ai-in-apparent-fraud-effort/"
+      }
+    },
     {
       "date": "2026-12-10",
       "delta": -0.3,
