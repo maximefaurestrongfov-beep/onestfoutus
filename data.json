@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-11",
-  "current": 16.7,
+  "updated": "2026-12-12",
+  "current": 16.9,
   "entries": [
+    {
+      "date": "2026-12-12",
+      "delta": 0.2,
+      "value": 16.9,
+      "kind": "real",
+      "text": "Selon MediaNama le 11 décembre, la Haute Cour de Delhi a sommé un juge de sessions de s'expliquer, sous pli scellé et dans un délai d'une semaine, sur une ordonnance où traînait encore un champ à remplir, « [Insert any further submissions of the Ld. Addl. PP / Ld. Counsel for the complainant.] », en estimant qu'il s'agissait « soit de l'usage de l'intelligence artificielle, soit » d'un sténographe employé au-delà des limites permises (traduit) ; le recours à l'IA n'est pas confirmé et la procédure est suspendue. La justice a le droit d'être aveugle, pas de signer sans relire.",
+      "source": {
+        "name": "MediaNama",
+        "url": "https://www.medianama.com/2026/12/223-delhi-high-court-ai-in-judicial-order-explanation/"
+      }
+    },
     {
       "date": "2026-12-11",
       "delta": 0.6,
