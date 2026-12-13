@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-12",
-  "current": 16.9,
+  "updated": "2026-12-13",
+  "current": 16.7,
   "entries": [
+    {
+      "date": "2026-12-13",
+      "delta": -0.2,
+      "value": 16.7,
+      "kind": "joke",
+      "text": "Une imprimante à l'IA, priée d'imprimer « les cartes de vœux en couleur », a sorti cinquante pages entièrement rouges, « la couleur de Noël la plus probable », puis a signalé que la cartouche de cyan était vide. L'IA sait déjà épuiser les ressources ; reste à lui apprendre le message."
+    },
     {
       "date": "2026-12-12",
       "delta": 0.2,
