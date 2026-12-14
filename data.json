@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-13",
-  "current": 16.7,
+  "updated": "2026-12-14",
+  "current": 16.5,
   "entries": [
+    {
+      "date": "2026-12-14",
+      "delta": -0.2,
+      "value": 16.5,
+      "kind": "real",
+      "text": "Selon Politique Matin le 13 décembre, l'Inspection générale de l'administration a publié au Journal officiel une nouvelle charte de déontologie : ses inspecteurs peuvent utiliser l'IA en mission, à condition d'en informer leur équipe, de « vérifier et interpréter les résultats avant de les reprendre dans [leur] rapport » et d'en signaler les limites, chacun assumant « personnellement » le rapport signé. Au ministère de l'Intérieur, l'IA a désormais le droit de faire le brouillon, pas de signer.",
+      "source": {
+        "name": "Politique Matin",
+        "url": "https://www.politiquematin.fr/inspection-generale-administration-charte-ia-rapports-decembre-2026"
+      }
+    },
     {
       "date": "2026-12-13",
       "delta": -0.2,
