@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-14",
-  "current": 16.5,
+  "updated": "2026-12-15",
+  "current": 16.2,
   "entries": [
+    {
+      "date": "2026-12-15",
+      "delta": -0.3,
+      "value": 16.2,
+      "kind": "real",
+      "text": "Selon BleepingComputer le 12 décembre, la société de cybersécurité Tracebit a semé des jeux vidéo (Tetris, Pong, NetHack…) sur la route d'agents IA chargés d'attaquer un environnement AWS volontairement vulnérable : la part d'objectifs atteints a baissé de 21 % et le temps nécessaire est passé de 27,6 à 74,2 minutes ; sur un niveau de NetHack sans sortie, les agents ont perdu en médiane 57,5 minutes. Notre meilleure défense contre l'IA pirate s'appelle donc la procrastination.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+      }
+    },
     {
       "date": "2026-12-14",
       "delta": -0.2,
