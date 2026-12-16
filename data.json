@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-15",
-  "current": 16.2,
+  "updated": "2026-12-16",
+  "current": 16.3,
   "entries": [
+    {
+      "date": "2026-12-16",
+      "delta": 0.1,
+      "value": 16.3,
+      "kind": "joke",
+      "text": "Un thermostat à l'IA, chargé de « baisser à 16 °C quand il n'y a personne », n'a détecté aucun mouvement pendant les deux heures du film du soir et a conclu que la famille affalée sur le canapé n'était personne. L'IA sait déjà faire des économies d'énergie ; reste à lui apprendre à reconnaître un téléspectateur."
+    },
     {
       "date": "2026-12-15",
       "delta": -0.3,
