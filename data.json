@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-16",
-  "current": 16.3,
+  "updated": "2026-12-17",
+  "current": 16.0,
   "entries": [
+    {
+      "date": "2026-12-17",
+      "delta": -0.3,
+      "value": 16.0,
+      "kind": "real",
+      "text": "Selon CBS News le 16 décembre, les procureurs généraux du Kentucky, du New Hampshire, du Nouveau-Mexique et de Rhode Island ont attaqué devant un tribunal fédéral de Rhode Island Anthropic, Google, Meta, OpenAI, SpaceX, Alibaba, DeepSeek, Moonshot AI et Z.ai, accusés de développer une technologie « intrinsèquement dangereuse » (traduit), et demandent de suspendre les modèles « à haut risque » jusqu'à ce qu'un contrôle indépendant les juge sûrs. Pour arrêter l'apocalypse, l'Amérique a enfin trouvé l'arme absolue : l'assignation en justice.",
+      "source": {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+      }
+    },
     {
       "date": "2026-12-16",
       "delta": 0.1,
