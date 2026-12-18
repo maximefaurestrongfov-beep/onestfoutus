@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-17",
-  "current": 16.0,
+  "updated": "2026-12-18",
+  "current": 15.8,
   "entries": [
+    {
+      "date": "2026-12-18",
+      "delta": -0.2,
+      "value": 15.8,
+      "kind": "real",
+      "text": "Selon The Next Web le 16 décembre, Adobe ajoute à Photoshop et Lightroom un réglage « Enable generative AI features » qui coupe d'un clic tous les outils génératifs (Remplissage génératif, Extension générative, Suppression générative) tout en gardant les outils qui ne génèrent rien, comme la sélection du sujet ; Illustrator et InDesign suivront en janvier, Premiere et After Effects au printemps. Pour l'humanité, le premier bouton d'arrêt d'urgence de l'IA est enfin là : il est rangé dans les Préférences, et l'IA y reste allumée par défaut.",
+      "source": {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting"
+      }
+    },
     {
       "date": "2026-12-17",
       "delta": -0.3,
