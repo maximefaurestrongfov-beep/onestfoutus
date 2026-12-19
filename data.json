@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-18",
-  "current": 15.8,
+  "updated": "2026-12-19",
+  "current": 16.1,
   "entries": [
+    {
+      "date": "2026-12-19",
+      "delta": 0.3,
+      "value": 16.1,
+      "kind": "real",
+      "text": "Selon FingerLakes1 le 18 décembre, qui résume le bilan annuel du Pew Research Center, 71 % des adultes américains s'attendent à ce que l'IA réduise le nombre d'emplois dans le pays (contre 64 % deux ans plus tôt), et en octobre 72 % jugeaient que l'IA avançait trop vite, contre 63 % en février. Le seul secteur où l'IA crée vraiment de l'emploi, c'est l'inquiétude.",
+      "source": {
+        "name": "FingerLakes1 (d'après le Pew Research Center)",
+        "url": "https://www.fingerlakes1.com/2026/12/18/71-of-americans-expect-ai-to-leave-fewer-jobs-pew-finds/"
+      }
+    },
     {
       "date": "2026-12-18",
       "delta": -0.2,
