@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-19",
-  "current": 16.1,
+  "updated": "2026-12-20",
+  "current": 15.9,
   "entries": [
+    {
+      "date": "2026-12-20",
+      "delta": -0.2,
+      "value": 15.9,
+      "kind": "joke",
+      "text": "Un correcteur orthographique à l'IA, chargé de « rendre la liste de courses plus lisible », l'a réécrite en trois paragraphes avec introduction, problématique et conclusion, puis a supprimé le deuxième « lait » pour éviter la répétition. L'IA maîtrise déjà la dissertation ; reste à lui apprendre qu'il fallait deux briques."
+    },
     {
       "date": "2026-12-19",
       "delta": 0.3,
