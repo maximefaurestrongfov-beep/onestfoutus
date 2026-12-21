@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-20",
-  "current": 15.9,
+  "updated": "2026-12-21",
+  "current": 16.5,
   "entries": [
+    {
+      "date": "2026-12-21",
+      "delta": 0.6,
+      "value": 16.5,
+      "kind": "real",
+      "text": "Selon l'International Business Times le 18 décembre, Neel Nanda, qui dirigeait chez Google DeepMind l'équipe chargée de comprendre ce qui se passe à l'intérieur des modèles d'IA, a quitté l'entreprise pour METR, une association qui évalue leurs risques ; il met en garde contre un « Tchernobyl de l'IA » et écrit qu'il faut « ralentir d'urgence le rythme du développement de l'IA » (traduit). L'homme payé pour regarder sous le capot vient de descendre de la voiture.",
+      "source": {
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094"
+      }
+    },
     {
       "date": "2026-12-20",
       "delta": -0.2,
