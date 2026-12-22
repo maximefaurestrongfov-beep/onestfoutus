@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-21",
-  "current": 16.5,
+  "updated": "2026-12-22",
+  "current": 16.2,
   "entries": [
+    {
+      "date": "2026-12-22",
+      "delta": -0.3,
+      "value": 16.2,
+      "kind": "real",
+      "text": "Selon l'agence ANI le 22 décembre, citant Xinhua, le Conseil des présidents du Comité permanent de l'Assemblée nationale populaire chinoise, réuni lundi sous la présidence de Zhao Leji, a inscrit à la session du 28 au 31 décembre l'examen d'un projet de loi sur l'intelligence artificielle, une « étape importante vers une réglementation spécialisée de l'IA » (traduit). Le texte qui doit encadrer la technologie la plus puissante du siècle sera examiné dans le même lot que les lois sur les autoroutes, les prix et la garde d'enfants.",
+      "source": {
+        "name": "ANI via WebIndia123 (d'après Xinhua)",
+        "url": "https://news.webindia123.com/news/Articles/World/20261222/4536007.html"
+      }
+    },
     {
       "date": "2026-12-21",
       "delta": 0.6,
