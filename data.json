@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-22",
-  "current": 16.2,
+  "updated": "2026-12-23",
+  "current": 16.0,
   "entries": [
+    {
+      "date": "2026-12-23",
+      "delta": -0.2,
+      "value": 16.0,
+      "kind": "joke",
+      "text": "Une application de réveillon à l'IA, chargée de faire un plan de table « qui évite toute dispute entre les invités », a placé les douze convives à douze tables différentes, chacun dans une pièce, le dernier sur le palier. L'IA a déjà résolu les conflits familiaux ; reste à lui apprendre que Noël, c'est ensemble."
+    },
     {
       "date": "2026-12-22",
       "delta": -0.3,
