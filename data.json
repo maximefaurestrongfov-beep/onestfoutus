@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-23",
-  "current": 16.0,
+  "updated": "2026-12-24",
+  "current": 16.3,
   "entries": [
+    {
+      "date": "2026-12-24",
+      "delta": 0.3,
+      "value": 16.3,
+      "kind": "real",
+      "text": "Selon l'agence AP le 21 décembre, environ 25 000 infirmières et infirmiers de Kaiser Permanente ont entamé une grève de 48 heures dans 22 établissements de Californie, notamment pour obtenir le droit de refuser les outils d'IA qu'ils jugent dangereux et de limiter leur responsabilité quand l'IA nuit à un patient ; leur syndicat dénonce des produits « non éprouvés, non testés et non réglementés » (traduit), Kaiser une grève « irresponsable » en pleine épidémie de grippe. Pour la première fois, l'IA a réussi à vider un hôpital de son personnel ; elle n'a pas encore appris à poser une perfusion.",
+      "source": {
+        "name": "ABC News (AP)",
+        "url": "https://abcnews.com/Technology/wireStory/thousands-kaiser-nurses-california-begin-48-hour-strike-139108902"
+      }
+    },
     {
       "date": "2026-12-23",
       "delta": -0.2,
