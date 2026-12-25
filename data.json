@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-24",
-  "current": 16.3,
+  "updated": "2026-12-25",
+  "current": 16.0,
   "entries": [
+    {
+      "date": "2026-12-25",
+      "delta": -0.3,
+      "value": 16.0,
+      "kind": "real",
+      "text": "Selon Unilad le 24 décembre, à 8 h 40 (heure de New York) le NORAD situait le père Noël à Canberra en route vers Melbourne, tandis que ChatGPT le disait « au-dessus de la Russie », que Gemini le voyait traverser « l'Extrême-Orient russe, le Pacifique Sud et l'Asie de l'Est » (traduit) et que Duck.ai, prudent, renvoyait vers les trackers officiels. Les IA censées tout savoir n'arrivent pas encore à localiser un vieux monsieur en traîneau rouge suivi en direct par un radar militaire.",
+      "source": {
+        "name": "Unilad",
+        "url": "https://www.unilad.com/news/world-news/three-ai-chatbots-were-asked-where-santa-was-at-same-time-norad-514070-20261224"
+      }
+    },
     {
       "date": "2026-12-24",
       "delta": 0.3,
