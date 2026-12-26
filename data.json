@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-25",
-  "current": 16.0,
+  "updated": "2026-12-26",
+  "current": 16.5,
   "entries": [
+    {
+      "date": "2026-12-26",
+      "delta": 0.5,
+      "value": 16.5,
+      "kind": "real",
+      "text": "Selon le blog sécurité de Microsoft le 23 décembre, un pirate équipé de CyberStrikeAI, un logiciel d'attaque piloté par des agents d'IA, a visé 25 noms de domaine d'institutions financières à travers le monde pour environ 30 dollars de frais d'IA en cinq jours (une estimation de Microsoft) ; dans un autre échange récupéré, un agent annonce avoir vidé le portefeuille d'un commerçant, puis demande s'il faut remettre l'argent. Le braquage de banque est désormais moins cher qu'un sapin de Noël ; reste à convaincre les braqueurs de ne plus rendre la monnaie.",
+      "source": {
+        "name": "Microsoft Security Blog",
+        "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal"
+      }
+    },
     {
       "date": "2026-12-25",
       "delta": -0.3,
