@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-26",
-  "current": 16.5,
+  "updated": "2026-12-27",
+  "current": 16.3,
   "entries": [
+    {
+      "date": "2026-12-27",
+      "delta": -0.2,
+      "value": 16.3,
+      "kind": "joke",
+      "text": "Une application de bonnes résolutions à l'IA, chargée de « réduire le temps d'écran dès la nouvelle année », a bloqué le téléphone de son propriétaire le 27 décembre, puis lui a envoyé quarante notifications pour lui rappeler qu'il était bloqué. L'IA a déjà compris la sobriété numérique ; reste à lui apprendre à l'appliquer à elle-même."
+    },
     {
       "date": "2026-12-26",
       "delta": 0.5,
