@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-27",
-  "current": 16.3,
+  "updated": "2026-12-28",
+  "current": 16.6,
   "entries": [
+    {
+      "date": "2026-12-28",
+      "delta": 0.3,
+      "value": 16.6,
+      "kind": "real",
+      "text": "Selon le South China Morning Post le 26 décembre, le dictionnaire japonais Sanseido a placé en tête de sa liste annuelle des mots nouveaux « gyurareru », un terme qui désigne le fait de perdre son emploi à cause de l'IA, formé du « gyu » de « singularité » et du suffixe passif « rareru ». L'IA n'a pas encore pris tous les postes, mais elle a déjà pris la première place du dictionnaire.",
+      "source": {
+        "name": "Young Post (South China Morning Post)",
+        "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai"
+      }
+    },
     {
       "date": "2026-12-27",
       "delta": -0.2,
