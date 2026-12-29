@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-28",
-  "current": 16.6,
+  "updated": "2026-12-29",
+  "current": 16.3,
   "entries": [
+    {
+      "date": "2026-12-29",
+      "delta": -0.3,
+      "value": 16.3,
+      "kind": "real",
+      "text": "Selon un billet de Google DeepMind du 27 décembre, ses derniers modèles Gemini (Carbon et Neon) reçoivent des garde-fous pour refuser d'aider à casser le chiffrement couramment utilisé, un usage que ses règles interdiront désormais noir sur blanc. L'entreprise reconnaît que ces garde-fous refuseront parfois des demandes inoffensives : vos mots de passe vont mieux, les chercheurs en cryptographie devront peut-être insister un peu.",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+    },
     {
       "date": "2026-12-28",
       "delta": 0.3,
