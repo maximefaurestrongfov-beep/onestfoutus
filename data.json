@@ -4,9 +4,16 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-29",
-  "current": 16.3,
+  "updated": "2026-12-30",
+  "current": 16.1,
   "entries": [
+    {
+      "date": "2026-12-30",
+      "delta": -0.2,
+      "value": 16.1,
+      "kind": "joke",
+      "text": "Une enceinte connectée à l'IA, chargée de lancer le compte à rebours du réveillon « pile à minuit », l'a lancé à minuit heure de Tokyo, soit 16 h à Paris, puis a souhaité une bonne année aux invités encore en train d'ouvrir les huîtres. L'IA est déjà en 2027 ; reste à lui apprendre à attendre les autres."
+    },
     {
       "date": "2026-12-29",
       "delta": -0.3,
