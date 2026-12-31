@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-30",
-  "current": 16.1,
+  "updated": "2026-12-31",
+  "current": 15.9,
   "entries": [
+    {
+      "date": "2026-12-31",
+      "delta": -0.2,
+      "value": 15.9,
+      "kind": "real",
+      "text": "Selon Euronews le 30 décembre, la commission de l'énergie et du commerce de la Chambre des représentants américaine convoque le 9 février 2027 les patrons d'Anthropic, Google, Meta, OpenAI et SpaceX pour témoigner sur l'IA et la cybersécurité ; son futur président, Frank Pallone, assure que « les Américains veulent que le Congrès fixe un code de la route pour l'IA » (traduit). Après des années à rouler sans permis, l'IA va enfin passer devant le moniteur, et le moniteur, c'est le Congrès.",
+      "source": {
+        "name": "Euronews",
+        "url": "https://euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+      }
+    },
     {
       "date": "2026-12-30",
       "delta": -0.2,
