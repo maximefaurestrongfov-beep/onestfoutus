@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2026-12-31",
-  "current": 15.9,
+  "updated": "2027-01-01",
+  "current": 16.4,
   "entries": [
+    {
+      "date": "2027-01-01",
+      "delta": 0.5,
+      "value": 16.4,
+      "kind": "real",
+      "text": "Selon Fortune le 31 décembre, une vague de cyberattaques a frappé l'Asie pendant les fêtes : les douanes sud-coréennes ont signalé le 25 décembre un piratage soupçonné d'avoir été mené avec l'IA, qui a exposé les données d'environ 860 000 voyageurs, et à Hong Kong le responsable de l'innovation Sun Dong reconnaît que « la capacité d'attaque est plus forte que notre capacité de défense » (traduit). Le père Noël n'est pas le seul à être passé par toutes les cheminées cette année.",
+      "source": {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas"
+      }
+    },
     {
       "date": "2026-12-31",
       "delta": -0.2,
