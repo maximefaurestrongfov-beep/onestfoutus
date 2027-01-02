@@ -4,9 +4,20 @@
     "date": "2026-10-20",
     "value": 15.0
   },
-  "updated": "2027-01-01",
-  "current": 16.4,
+  "updated": "2027-01-02",
+  "current": 16.0,
   "entries": [
+    {
+      "date": "2027-01-02",
+      "delta": -0.4,
+      "value": 16.0,
+      "kind": "real",
+      "text": "Selon MLQ.ai le 1er janvier, la loi californienne SB 867 est entrée en vigueur : pendant quatre ans, jusqu'au 1er janvier 2031, il est interdit de fabriquer ou de vendre des jouets pour les moins de 16 ans équipés d'un chatbot « compagnon », un texte voté à l'unanimité au Sénat et à 74 voix contre 1 à l'Assemblée. L'apocalypse IA devra se passer de nounours : en Californie, le doudou a de nouveau le droit de se taire.",
+      "source": {
+        "name": "MLQ.ai",
+        "url": "https://mlq.ai/news/californias-four-year-ban-on-ai-chatbot-toys-for-kids-under-16-starts/"
+      }
+    },
     {
       "date": "2027-01-01",
       "delta": 0.5,
